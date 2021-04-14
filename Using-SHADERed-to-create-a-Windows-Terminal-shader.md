@@ -12,13 +12,13 @@ The WindowsTerminal.sprj is a SHADERed project file template which includes ever
 # WindowsTerminal.sprj file layout
 File|Description
 ---|---
-WindowsTerminal.hlsl|The shader which will be used by Windows Terminal. This and maybe the image file should be the only files you need to modify.
+WindowsTerminal.hlsl|_The shader_ which will be used by Windows Terminal. This and maybe the image file should be the only files you need to modify.
 sample.png|A .png screen capture of a terminal window representative of what might be seen. This can be replaced with another image, but it is discouraged to delete the image from the project and add a new one because of the additional settings required for things to work smoothly. Just replace the image on disk and reload the project for it to take effect.
 ---|---
 WindowsTerminal.sprj|The SHADERed project file
-SHADERed\SHADERed.hlsl|This is the vertex shader required for SHADERed to render and to pass through expected values for the pixel shader
+SHADERed\SHADERed.hlsl|Used by SHADERed to render and pass expected values for the pixel shader
 SHADERed\Debug.hlsl|Used by SHADERed to provide useful debug output
-SHADERed\GeometryPatch.hlsl|This shader is used by SHADERed to translate the coordinate geometry used with SHADERed to the coordinate geometry expected by Windows Terminal.
+SHADERed\GeometryPatch.hlsl|Used by SHADERed to translate the coordinate geometry used with SHADERed to the coordinate geometry expected by Windows Terminal.
 
 # Integrating with Windows Terminal
 It is recommended to create a .terminal folder under your user profile and keep links to your shader files there.
